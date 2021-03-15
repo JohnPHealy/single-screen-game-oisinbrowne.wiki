@@ -1,0 +1,1 @@
+**Level Concept:** I began production with the intent to make a vertical level, one where once you miss a jump, you're still in control of how much progress you lose. Games like Pogostuck and Jump King share similar layouts, though the focus on those games is mastering unyielding controls and wrestling with a lack of control.
