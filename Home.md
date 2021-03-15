@@ -1,0 +1,7 @@
+**Level Concept: **I began production with the intent to make a vertical level, one where once you miss a jump, you're still in control of how much progress you lose. Games like Pogostuck and Jump King share similar layouts, though the focus on those games is mastering unyielding controls and wrestling with a lack of control.
+
+**Whiteboxing: **Whiteboxing went by with relative ease, as I had a defined plan going into the process. Some minor tweaks were made to platform heights and movement parameters, but overall it went by without much issue. I added the ability to walljump if you're touching the edge of a platform, allowing for course correction if you just miss a jump (or to allow for more tight jumps than before).
+
+**Playtesting: **The playtesting feedback was very helpful in grasping what was missing from my project. While the walljumping mechanic was overall well received, one person mentioned that there wasn't much to interact with dynamically. They made a good point, the only real system to interact with was the static platforms. It was also mentioned that the level was a bit too short.
+
+**Iteration: **Upon receiving the feedback from the playtests, I added a moving projectile that can knock you off if you aren't careful. I also doubled the length of the level.
