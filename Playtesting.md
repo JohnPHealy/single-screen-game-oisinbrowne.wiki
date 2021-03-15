@@ -1,0 +1,1 @@
+**Playtesting:** The playtesting feedback was very helpful in grasping what was missing from my project. While the walljumping mechanic was overall well received, one person mentioned that there wasn't much to interact with dynamically. They made a good point, the only real system to interact with was the static platforms. It was also mentioned that the level was a bit too short.
